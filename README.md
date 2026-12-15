@@ -1,4 +1,4 @@
-# 🧠 UINIC WebDev — MindPath
+# 🧠 Moodly — MindPath
 
 ![Laravel](https://img.shields.io/badge/Laravel-12.x-FF2D20?logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-%5E8.2-777BB4?logo=php&logoColor=white)
@@ -13,6 +13,15 @@
 > Platform perjalanan kesehatan mental dengan UI gamified: journaling, mood tracking, missions, dan chatbot konseling — dibangun dengan Laravel + Inertia React.
 
 ---
+
+## 📚 Daftar Isi
+
+- [Fitur Utama](#-fitur-utama)
+- [Teknologi](#-teknologi)
+- [Persiapan Lokal](#️-persiapan-lokal)
+- [Environment Variables](#-environment-variables)
+- [Deploy ke Vercel](#-deploy-ke-vercel)
+- [Lisensi](#-lisensi)
 
 ## ✨ Fitur Utama
 - Dashboard modern dengan top navbar konsisten.
